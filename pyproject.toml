@@ -1,0 +1,10 @@
+[project]
+name = "comfyui-friendly-string"
+description = ""
+version = "0.0.1"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/ZeronoFreya/ComfyUI-Friendly-String"
+

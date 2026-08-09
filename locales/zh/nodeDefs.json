@@ -1,0 +1,46 @@
+{
+  "FN_StringMultiline": {
+    "display_name": "📝 命名文本 ( 多行 )",
+    "description": "文本输入框",
+    "inputs": {
+      "key": {
+        "name": "名称",
+        "tooltip": "可用于格式化字符串"
+      },
+      "value": {
+        "name": "字符串",
+        "tooltip": ""
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "字符串",
+        "tooltip": ""
+      }
+    }
+  },
+  "FN_StringFormat": {
+    "display_name": "格式化文本",
+    "description": "",
+    "inputs": {
+      "f_string": {
+        "name": "字符串模版",
+        "tooltip": ""
+      },
+      "clean_delimiters": {
+        "name": "清理多余分隔符",
+        "tooltip": ""
+      },
+      "custom_delimiters": {
+        "name": "自定义分隔符",
+        "tooltip": ""
+      }
+    },
+    "outputs": {
+      "0": {
+        "name": "字符串",
+        "tooltip": ""
+      }
+    }
+  }
+}
